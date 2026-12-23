@@ -36,12 +36,13 @@ export function Navbar({ activeRoute, onNavigate }: NavbarProps) {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
+      className={`fixed inset-x-0 top-0 z-40 border-b transition-colors duration-300 ${
         scrolled || mobileOpen || activeRoute !== 'home'
-          ? 'border-b border-hairline bg-[#fafafa]/92 backdrop-blur-md'
-          : 'border-b border-transparent bg-[#fafafa]/70 backdrop-blur-[2px] lg:bg-transparent lg:backdrop-blur-none'
+          ? 'border-hairline bg-[#fafafa]/95 backdrop-blur-md'
+          : 'border-transparent bg-[#fafafa]/85 backdrop-blur-sm'
       }`}
     >
+      <div className="flex h-20 w-full items-center justify-between px-6 sm:px-10 lg:px-[4.8%]">
       <div className="flex h-20 w-full items-center justify-between px-6 sm:px-10 lg:px-[4.8%]">
         <a
           href="#/"
